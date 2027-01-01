@@ -1,5 +1,5 @@
 {
-  "repository": "centralmacatuba/websocket-monitor",
+  "repository": "central-macatuba/websocket-monitor",
   "expectedIntervalMinutes": 5,
   "services": [
     {
