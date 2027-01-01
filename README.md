@@ -89,7 +89,7 @@ A página estática fica em `status-page/` e é publicada pelo workflow `.github
 
 **Endereço esperado:** https://websocket.centralmacatuba.qzz.io/
 
-O arquivo `status-page/CNAME` já declara `websocket.centralmacatuba.qzz.io`. Depois da integração, configure no DNS o CNAME `websocket` apontando para `centralmacatuba.github.io` e confirme o domínio em **Settings → Pages**; habilite **Enforce HTTPS** quando o certificado estiver disponível.
+O arquivo `status-page/CNAME` já declara `websocket.centralmacatuba.qzz.io`. Depois da integração, configure no DNS o CNAME `websocket` apontando para `central-macatuba.github.io` e confirme o domínio em **Settings → Pages**; habilite **Enforce HTTPS** quando o certificado estiver disponível.
 
 A publicação é acionada por um workflow reutilizável chamado ao final do monitoramento, inclusive quando uma probe falha, quando os arquivos da página mudam na branch `principal`, ou manualmente. O workflow reutilizável consulta o código confiável da branch `principal` e não consome artefatos produzidos por execuções de pull requests. O builder lê as issues/comentários públicos do próprio repositório, gera JSON estático e distintivos SVG e publica tudo pelo fluxo oficial de artefatos do GitHub Pages.
 
