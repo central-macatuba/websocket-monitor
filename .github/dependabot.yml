@@ -7,7 +7,7 @@ updates:
     labels:
       - dependencies
     assignees:
-      - centralmacatuba
+      - centralmacatubaBOT
       - desenvolvedor-ee
       - desenvolvedoree-bot
     ignore:
@@ -25,6 +25,6 @@ updates:
     labels:
       - github-actions
     assignees:
-      - centralmacatuba
+      - centralmacatubaBOT
       - desenvolvedor-ee
       - desenvolvedoree-bot
