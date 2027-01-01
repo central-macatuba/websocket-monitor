@@ -12,7 +12,7 @@ discussions, pull requests, or other public channels.
 
 Use GitHub's private vulnerability reporting for this repository:
 
-https://github.com/centralmacatuba/websocket-monitor/security/advisories/new
+https://github.com/central-macatuba/websocket-monitor/security/advisories/new
 
 Include, when possible:
 
