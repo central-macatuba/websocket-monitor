@@ -4,12 +4,27 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: America/Sao_Paulo
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
+    versioning-strategy: increase
     labels:
       - dependencies
+    commit-message:
+      prefix: "chore(deps)"
     assignees:
       - centralmacatubaBOT
       - desenvolvedor-ee
       - desenvolvedoree-bot
+    groups:
+      npm-minor-and-patch:
+        applies-to: version-updates
+        update-types:
+          - minor
+          - patch
     ignore:
       # 0.27+ usa protocolo incompatível com o servidor 0.26.0 e o cliente
       # oficial 0.25.4 — só subir numa migração coordenada (ver mcraft#36)
@@ -22,9 +37,24 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: America/Sao_Paulo
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
     labels:
+      - dependencies
       - github-actions
+    commit-message:
+      prefix: "chore(ci)"
     assignees:
       - centralmacatubaBOT
       - desenvolvedor-ee
       - desenvolvedoree-bot
+    groups:
+      actions-minor-and-patch:
+        applies-to: version-updates
+        update-types:
+          - minor
+          - patch
